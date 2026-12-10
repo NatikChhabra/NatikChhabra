@@ -8,7 +8,7 @@ I learn by running real systems and writing them down as code. I build with Clau
 | Project | What it is | Stack |
 |---|---|---|
 | [homelab](https://github.com/NatikChhabra/homelab) | Config for my home server: 26 containers, 15 scheduled jobs with heartbeat alerts, a 135-check weekly audit, nightly verified backups and a pre-commit secret scanner. | Docker, Bash, PowerShell, Python |
-| [Certferry](https://github.com/NatikChhabra/Certferry) | Early work in progress. Open-source TLS certificate renewal for machines that cannot renew on their own, starting with a free deadline checker for the March 2027 certificate changes. | Go |
+| [boottop](https://github.com/NatikChhabra/boottop) | Early work in progress. Open-source TLS certificate renewal for machines that cannot renew on their own, starting with a free deadline checker for the March 2027 certificate changes. | Go |
 
 ### Side work
 | Project | What it is | Stack |
