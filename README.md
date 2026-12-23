@@ -7,7 +7,7 @@ I learn by running real systems and writing them down as code. I build with Clau
 ### Cloud and security
 | Project | What it is | Stack |
 |---|---|---|
-| [homelab](https://github.com/NatikChhabra/homelab) | Config for my home server: 26 containers, 15 scheduled jobs with heartbeat alerts, a 135-check weekly audit, nightly verified backups and a pre-commit secret scanner. | Docker, Bash, PowerShell, Python |
+| [homelab](https://github.com/NatikChhabra/homelab) | Config for my home server: 36 containers, 17 scheduled jobs, heartbeat alerts, a 146-check daily audit, nightly verified backups and a pre-commit secret scanner. | Docker, Bash, PowerShell, Python |
 | [boottop](https://github.com/NatikChhabra/boottop) | Early work in progress. Open-source TLS certificate renewal for machines that cannot renew on their own, starting with a free deadline checker for the March 2027 certificate changes. | Go |
 
 ### Side work
